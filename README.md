@@ -1,0 +1,3 @@
+# Real-Time Collaborative Code Editor
+
+This project is a real-time collaborative code editor that allows multiple users to edit the same document simultaneously using WebSockets for low-latency communication and real-time synchronization. It follows a client-server architecture where the frontend captures and sends user edits while the backend manages active connections and broadcasts updates to ensure all users see consistent changes. The project is structured as a pnpm monorepo with separate client and server applications built using JavaScript/TypeScript and Node.js. It is currently under development, with future improvements planned for better conflict resolution, scalability, and persistent document storage.
